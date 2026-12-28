@@ -1,0 +1,9 @@
+{
+  "events": 12000,
+  "orders": 24000,
+  "late": 100,
+  "rebuilt": 100,
+  "before_cents": 78566000,
+  "after_cents": 78576000,
+  "replayed_keys_rebuilt": 0
+}
